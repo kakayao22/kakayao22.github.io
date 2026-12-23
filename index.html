@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <script>
+      try {
+        const pref = localStorage.getItem('ink-blue-theme');
+        if (pref === 'dark' || pref === 'light') document.querySelector('meta[name="color-scheme"]').content = pref;
+      } catch {}
+    </script>
+    <meta name="description" content="Junjie Yao, PhD Student in Mathematics at Shanghai Jiao Tong University. My research focuses on applied mathematics and deep learning.">
+    <meta name="author" content="Junjie Yao">
+    <title>Junjie Yao · Shanghai Jiao Tong University</title>
+    <link rel="icon" href="assets/ink.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="fonts.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Adapted from Galaxy-Dawn / academic-homepage-templates / Ink. MIT license in licenses/Ink-MIT.txt. -->
+    <div class="wash" aria-hidden="true"></div>
+    <a href="#about" class="skip-link">Skip to main content</a>
+
+    <!-- Vertical TOC -->
+    <button type="button" class="toc-toggle" aria-expanded="false" aria-controls="toc" aria-label="Open navigation" hidden>
+        <svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.4" fill="none" aria-hidden="true">
+          <path d="M2 6.5h16M2 13.5h16"/>
+        </svg>
+    </button>
+    <nav id="toc" class="vertical-toc" aria-label="Table of Contents">
+        <a href="#about" class="toc-link" aria-current="location" data-section="about">About Me</a>
+        <a href="#publications" class="toc-link" data-section="publications" aria-label="Pub. — Publications">Pub.</a>
+        <a href="#education" class="toc-link" data-section="education" aria-label="Edu. — Education">Edu.</a>
+        <a href="#experience" class="toc-link" data-section="experience" aria-label="Exp. — Experience">Exp.</a>
+        <a href="#honors" class="toc-link" data-section="honors">Honors</a>
+        <a href="#contact" class="toc-link" data-section="contact">Contact</a>
+    </nav>
+
+    <!-- Theme Toggle -->
+    <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle theme" hidden>
+        <span class="toggle-dot"></span>
+    </button>
+
+    <main class="scroll-content">
+
+        <!-- Hero -->
+        <header id="about" tabindex="-1" class="hero">
+            <div class="ink-wash" aria-hidden="true"></div>
+            <div class="hero-inner">
+                <div class="hero-photo">
+                    <img src="assets/avatar.webp" alt="Cartoon portrait of Junjie Yao" width="560" height="560" fetchpriority="high">
+                </div>
+                <h1 class="hero-name">Junjie Yao</h1>
+                <p class="hero-role">PhD Student in Mathematics, <span>Shanghai Jiao Tong University</span></p>
+                <div class="hero-bio"><p><span>My research focuses on <em>applied mathematics</em> and <em>deep learning</em>.</span></p></div>
+                <div class="hero-links">
+                    <a href="#publications">Publications</a>
+                    <span class="link-dot" aria-hidden="true"></span>
+                    <a href="#contact">Contact</a>
+                    <span class="link-dot" aria-hidden="true"></span>
+                    <a href="assets/Junjie-Yao-CV.pdf" data-open="cv" aria-haspopup="dialog" aria-label="CV — Curriculum vitae">CV</a>
+                </div>
+                <div class="hero-motif" aria-hidden="true">
+                    <svg aria-hidden="true" viewBox="0 0 240 65" width="360" height="98" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <path id="petal-main" d="M0 0 C-1.5 -2, -2 -4, 0 -7 C2 -9, 3.5 -7, 3 -4 C2.8 -2, 1.5 0, 0 0Z"/>
+                            <path id="petal-side" d="M0 0 C-1 -1.8, -1.5 -3.5, 0 -6 C1.5 -7.5, 2.5 -5.5, 2 -3 C1.8 -1.2, 1 0, 0 0Z"/>
+                            <radialGradient id="petalGrad" cx="40%" cy="70%">
+                                <stop offset="0%" style="stop-color:var(--petal);stop-opacity:0.85"/>
+                                <stop offset="60%" style="stop-color:var(--petal);stop-opacity:0.75"/>
+                                <stop offset="100%" style="stop-color:var(--petal);stop-opacity:0.55"/>
+                            </radialGradient>
+                            <linearGradient id="branchGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" style="stop-color:var(--twig);stop-opacity:0.4"/>
+                                <stop offset="50%" style="stop-color:var(--twig);stop-opacity:0.5"/>
+                                <stop offset="100%" style="stop-color:var(--twig);stop-opacity:0.3"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M55 50 C70 45, 85 40, 100 35 C120 28, 145 24, 170 22 Q185 21, 195 22" stroke="url(#branchGrad)" stroke-width="2.3" fill="none" stroke-linecap="round"/>
+                        <path d="M115 31 Q114 27, 112 24" stroke="url(#branchGrad)" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+                        <path d="M148 24 Q149 27, 148 29" stroke="url(#branchGrad)" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+                        <circle cx="100" cy="35" r="1.1" fill="var(--twig)" opacity="0.25"/>
+                        <g transform="translate(70, 44)">
+                            <use href="#petal-side" fill="url(#petalGrad)" opacity="0.75" transform="rotate(-72)"/>
+                            <use href="#petal-side" fill="url(#petalGrad)" opacity="0.75" transform="rotate(216)"/>
+                            <use href="#petal-main" fill="url(#petalGrad)" opacity="0.9" transform="rotate(0)"/>
+                            <use href="#petal-main" fill="url(#petalGrad)" opacity="0.85" transform="rotate(72)"/>
+                            <use href="#petal-main" fill="url(#petalGrad)" opacity="0.85" transform="rotate(144)"/>
+                            <circle cx="0" cy="0" r="2.8" fill="#ffffff" opacity="0.92"/>
+                            <circle cx="0" cy="0" r="1.8" fill="#f9fdff" opacity="0.7"/>
+                            <g stroke="#7aafe0" stroke-width="0.35" fill="none">
+                                <path d="M0 0 Q0.5 -2, 0.8 -4.5" opacity="0.8"/>
+                                <path d="M0 0 Q-0.3 -1.8, -0.5 -4" opacity="0.75"/>
+                                <path d="M0 0 Q1.2 -1.5, 1.8 -3.8" opacity="0.7"/>
+                                <path d="M0 0 Q-1 -1.2, -1.5 -3.2" opacity="0.7"/>
+                                <path d="M0 0 Q0 -1.5, 0 -3.5" opacity="0.65"/>
+                            </g>
+                            <g fill="#ffe2a1">
+                                <circle cx="0.8" cy="-4.5" r="0.65" opacity="0.85"/>
+                                <circle cx="-0.5" cy="-4" r="0.6" opacity="0.8"/>
+                                <circle cx="1.8" cy="-3.8" r="0.55" opacity="0.75"/>
+                                <circle cx="-1.5" cy="-3.2" r="0.5" opacity="0.75"/>
+                                <circle cx="0" cy="-3.5" r="0.5" opacity="0.7"/>
+                            </g>
+                        </g>
+                        <g transform="translate(112, 23) scale(0.9)">
+                            <use href="#petal-side" fill="url(#petalGrad)" opacity="0.65" transform="rotate(-60)"/>
+                            <use href="#petal-side" fill="url(#petalGrad)" opacity="0.65" transform="rotate(60)"/>
+                            <use href="#petal-main" fill="url(#petalGrad)" opacity="0.75" transform="rotate(0) scale(0.85)"/>
+                            <use href="#petal-side" fill="url(#petalGrad)" opacity="0.7" transform="rotate(120) scale(0.8)"/>
+                            <use href="#petal-side" fill="url(#petalGrad)" opacity="0.7" transform="rotate(-120) scale(0.8)"/>
+                            <circle cx="0" cy="0" r="2" fill="#ffffff" opacity="0.9"/>
+                            <circle cx="0" cy="-3" r="0.45" fill="#ffe2a1" opacity="0.75"/>
+                            <path d="M-2 3 Q0 4 2 3 L1.8 4.5 Q0 5 -1.8 4.5Z" fill="#5798a9" opacity="0.5"/>
+                        </g>
+                        <g transform="translate(155, 26) scale(0.75)">
+                            <use href="#petal-side" fill="url(#petalGrad)" opacity="0.75" transform="rotate(-72)"/>
+                            <use href="#petal-main" fill="url(#petalGrad)" opacity="0.85" transform="rotate(0)"/>
+                            <use href="#petal-main" fill="url(#petalGrad)" opacity="0.8" transform="rotate(72)"/>
+                            <use href="#petal-main" fill="url(#petalGrad)" opacity="0.75" transform="rotate(144)"/>
+                            <use href="#petal-side" fill="url(#petalGrad)" opacity="0.7" transform="rotate(216)"/>
+                            <circle cx="0" cy="0" r="2.2" fill="#ffffff" opacity="0.9"/>
+                            <g fill="#ffe2a1">
+                                <circle cx="0.5" cy="-3.8" r="0.5" opacity="0.75"/>
+                                <circle cx="-0.4" cy="-3" r="0.45" opacity="0.7"/>
+                            </g>
+                        </g>
+                        <g transform="translate(148, 29) scale(0.45)">
+                            <ellipse cx="0" cy="-1" rx="3" ry="4" fill="var(--petal)" opacity="0.55"/>
+                            <path d="M-1.5 3 Q0 3.5 1.5 3 L1.2 4 Q0 4.2 -1.2 4Z" fill="#5798a9" opacity="0.4"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </header>
+
+        <div class="ink-divider" aria-hidden="true"></div>
+        <section tabindex="-1" id="publications" aria-labelledby="publications-heading">
+          <div class="section-grid">
+            <div class="section-side">
+              <h2 class="section-heading" id="publications-heading">Publications</h2><p class="equal">* Equal contribution</p>
+            </div>
+            <div class="section-main">
+              <ol class="bib-list" aria-label="Published and accepted papers">
+                <li class="bib-entry" id="yao2027cadoc">
+                  <div class="bib-copy">
+                    <a class="bib-title" href="https://arxiv.org/abs/2609.37012">CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents</a>
+                    <span class="bib-authors"><strong>Junjie Yao</strong>, Zhangchen Zhou, Zhi-Qin John Xu</span>
+                    <span class="bib-venue"><em>ICLR</em> 2027 <span class="distinction">· Accepted</span></span>
+                    <span class="bib-actions"><span class="bib-links">[<a href="https://arxiv.org/abs/2609.37012" aria-label="arXiv — CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents">arXiv</a>]</span><span class="bib-links">[<button type="button" data-open="article" data-idx="0" aria-haspopup="dialog" aria-label="Summary for CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents">Summary</button>]</span><span class="bib-links">[<button type="button" data-open="bib" data-idx="0" aria-haspopup="dialog" aria-label="BibTeX for CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents">BibTeX</button>]</span></span>
+                  </div>
+                  <button type="button" class="paper-figure" data-open="figure" data-idx="0"
+                  aria-label="Enlarge Fig. 1 from CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents" aria-haspopup="dialog">
+              <span class="paper-image"><img loading="lazy" decoding="async" width="1561" height="714"
+                src="assets/fig-cadoc.webp" alt="The cost of immediate edits and how CADOC replaces objects with retrievable cards."></span>
+              <span class="figure-label">Fig. 1 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></span>
+          </button>
+                </li>
+<li class="bib-entry" id="pmlr-v267-yao25g">
+                  <div class="bib-copy">
+                    <a class="bib-title" href="https://proceedings.mlr.press/v267/yao25g.html">An Analysis for Reasoning Bias of Language Models with Small Initialization</a>
+                    <span class="bib-authors"><strong>Junjie Yao</strong>, Zhongwang Zhang, Zhi-Qin John Xu</span>
+                    <span class="bib-venue"><em>ICML</em> 2025 <span class="distinction">· Spotlight</span></span>
+                    <span class="bib-actions"><span class="bib-links">[<a href="https://proceedings.mlr.press/v267/yao25g.html" aria-label="Paper — An Analysis for Reasoning Bias of Language Models with Small Initialization">Paper</a>]</span><span class="bib-links">[<button type="button" data-open="article" data-idx="1" aria-haspopup="dialog" aria-label="Summary for An Analysis for Reasoning Bias of Language Models with Small Initialization">Summary</button>]</span><span class="bib-links">[<button type="button" data-open="bib" data-idx="1" aria-haspopup="dialog" aria-label="BibTeX for An Analysis for Reasoning Bias of Language Models with Small Initialization">BibTeX</button>]</span></span>
+                  </div>
+                  <button type="button" class="paper-figure" data-open="figure" data-idx="1"
+                  aria-label="Enlarge Fig. 4 from An Analysis for Reasoning Bias of Language Models with Small Initialization" aria-haspopup="dialog">
+              <span class="paper-image"><img loading="lazy" decoding="async" width="1561" height="889"
+                src="assets/fig-icml.webp" alt="Embedding similarities for memory and reasoning anchors at epochs 50 and 900."></span>
+              <span class="figure-label">Fig. 4 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></span>
+          </button>
+                </li>
+<li class="bib-entry" id="yao2025multiscale">
+                  <div class="bib-copy">
+                    <a class="bib-title" href="https://doi.org/10.1016/j.cpc.2025.109802">Solving multiscale dynamical systems by deep learning</a>
+                    <span class="bib-authors"><strong>Junjie Yao</strong><sup title="Equal contribution">*</sup>, Yuxiao Yi<sup title="Equal contribution">*</sup>, Liangkai Hang, Weinan E, Weizong Wang, Yaoyu Zhang, Tianhan Zhang, Zhi-Qin John Xu</span>
+                    <span class="bib-venue"><em>Computer Physics Communications</em> 2025</span>
+                    <span class="bib-actions"><span class="bib-links">[<a href="https://doi.org/10.1016/j.cpc.2025.109802" aria-label="Paper — Solving multiscale dynamical systems by deep learning">Paper</a>]</span><span class="bib-links">[<button type="button" data-open="article" data-idx="2" aria-haspopup="dialog" aria-label="Summary for Solving multiscale dynamical systems by deep learning">Summary</button>]</span><span class="bib-links">[<button type="button" data-open="bib" data-idx="2" aria-haspopup="dialog" aria-label="BibTeX for Solving multiscale dynamical systems by deep learning">BibTeX</button>]</span></span>
+                  </div>
+                  <button type="button" class="paper-figure" data-open="figure" data-idx="2"
+                  aria-label="Enlarge Fig. 3 from Solving multiscale dynamical systems by deep learning" aria-haspopup="dialog">
+              <span class="paper-image"><img loading="lazy" decoding="async" width="1561" height="894"
+                src="assets/fig-ode.webp" alt="DeePODE and CVODE simulations of spherical and turbulent reaction fronts over time."></span>
+              <span class="figure-label">Fig. 3 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></span>
+          </button>
+                </li>
+<li class="bib-entry" id="zhang2026anchor">
+                  <div class="bib-copy">
+                    <a class="bib-title" href="https://doi.org/10.4208/jml.250723">Anchor Function: A Type of Benchmark Functions for Studying Language Models</a>
+                    <span class="bib-authors">Zhongwang Zhang, Zhiwei Wang, <strong>Junjie Yao</strong>, Zhangchen Zhou, Xiaolong Li, Weinan E, Zhi-Qin John Xu</span>
+                    <span class="bib-venue"><em>Journal of Machine Learning</em> 2026</span>
+                    <span class="bib-actions"><span class="bib-links">[<a href="https://doi.org/10.4208/jml.250723" aria-label="Paper — Anchor Function: A Type of Benchmark Functions for Studying Language Models">Paper</a>]</span><span class="bib-links">[<button type="button" data-open="article" data-idx="3" aria-haspopup="dialog" aria-label="Summary for Anchor Function: A Type of Benchmark Functions for Studying Language Models">Summary</button>]</span><span class="bib-links">[<button type="button" data-open="bib" data-idx="3" aria-haspopup="dialog" aria-label="BibTeX for Anchor Function: A Type of Benchmark Functions for Studying Language Models">BibTeX</button>]</span></span>
+                  </div>
+                  <button type="button" class="paper-figure" data-open="figure" data-idx="3"
+                  aria-label="Enlarge Fig. 5.4 from Anchor Function: A Type of Benchmark Functions for Studying Language Models" aria-haspopup="dialog">
+              <span class="paper-image"><img loading="lazy" decoding="async" width="1561" height="847"
+                src="assets/fig-anchor.webp" alt="How a two-layer transformer retrieves a token in the identity task."></span>
+              <span class="figure-label">Fig. 5.4 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></span>
+          </button>
+                </li>
+<li class="bib-entry" id="wang2025conservation">
+                  <div class="bib-copy">
+                    <a class="bib-title" href="https://doi.org/10.1016/j.combustflame.2025.114105">Enforcing physical conservation in neural network surrogate models for complex chemical kinetics</a>
+                    <span class="bib-authors">Tinghao Wang, Yuxiao Yi, <strong>Junjie Yao</strong>, Zhi-Qin John Xu, Tianhan Zhang, Zheng Chen</span>
+                    <span class="bib-venue"><em>Combustion and Flame</em> 2025</span>
+                    <span class="bib-actions"><span class="bib-links">[<a href="https://doi.org/10.1016/j.combustflame.2025.114105" aria-label="Paper — Enforcing physical conservation in neural network surrogate models for complex chemical kinetics">Paper</a>]</span><span class="bib-links">[<button type="button" data-open="article" data-idx="4" aria-haspopup="dialog" aria-label="Summary for Enforcing physical conservation in neural network surrogate models for complex chemical kinetics">Summary</button>]</span><span class="bib-links">[<button type="button" data-open="bib" data-idx="4" aria-haspopup="dialog" aria-label="BibTeX for Enforcing physical conservation in neural network surrogate models for complex chemical kinetics">BibTeX</button>]</span></span>
+                  </div>
+                  <button type="button" class="paper-figure" data-open="figure" data-idx="4"
+                  aria-label="Enlarge Fig. 1 from Enforcing physical conservation in neural network surrogate models for complex chemical kinetics" aria-haspopup="dialog">
+              <span class="paper-image"><img loading="lazy" decoding="async" width="1561" height="1155"
+                src="assets/fig-conservation.webp" alt="A neural network for chemical kinetics and three ways to handle conservation constraints."></span>
+              <span class="figure-label">Fig. 1 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></span>
+          </button>
+                </li>
+              </ol>
+              <h3 class="subheading">Preprints</h3>
+              <ol class="bib-list" aria-label="Preprints">
+                <li class="bib-entry" id="yao2026staircase">
+                  <div class="bib-copy">
+                    <a class="bib-title" href="https://arxiv.org/abs/2608.30315">Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization</a>
+                    <span class="bib-authors"><strong>Junjie Yao</strong>, Liangkai Hang, Zhi-Qin John Xu</span>
+                    <span class="bib-venue"><em>arXiv preprint</em> 2026</span>
+                    <span class="bib-actions"><span class="bib-links">[<a href="https://arxiv.org/abs/2608.30315" aria-label="arXiv — Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization">arXiv</a>]</span><span class="bib-links">[<button type="button" data-open="article" data-idx="5" aria-haspopup="dialog" aria-label="Summary for Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization">Summary</button>]</span><span class="bib-links">[<button type="button" data-open="bib" data-idx="5" aria-haspopup="dialog" aria-label="BibTeX for Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization">BibTeX</button>]</span></span>
+                  </div>
+                  <button type="button" class="paper-figure" data-open="figure" data-idx="5"
+                  aria-label="Enlarge Fig. 1 from Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization" aria-haspopup="dialog">
+              <span class="paper-image"><img loading="lazy" decoding="async" width="1561" height="801"
+                src="assets/fig-staircase.webp" alt="Token embeddings align with progressively higher-order patterns during training on addition."></span>
+              <span class="figure-label">Fig. 1 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></span>
+          </button>
+                </li>
+<li class="bib-entry" id="hang2026small">
+                  <div class="bib-copy">
+                    <a class="bib-title" href="https://arxiv.org/abs/2606.17945">Small Initialization Matters for Large Language Models</a>
+                    <span class="bib-authors">Liangkai Hang<sup title="Equal contribution">*</sup>, <strong>Junjie Yao</strong><sup title="Equal contribution">*</sup>, Zhiyu Li, Feiyu Xiong, Hongkang Yang, Zhi-Qin John Xu</span>
+                    <span class="bib-venue"><em>arXiv preprint</em> 2026</span>
+                    <span class="bib-actions"><span class="bib-links">[<a href="https://arxiv.org/abs/2606.17945" aria-label="arXiv — Small Initialization Matters for Large Language Models">arXiv</a>]</span><span class="bib-links">[<button type="button" data-open="article" data-idx="6" aria-haspopup="dialog" aria-label="Summary for Small Initialization Matters for Large Language Models">Summary</button>]</span><span class="bib-links">[<button type="button" data-open="bib" data-idx="6" aria-haspopup="dialog" aria-label="BibTeX for Small Initialization Matters for Large Language Models">BibTeX</button>]</span></span>
+                  </div>
+                  <button type="button" class="paper-figure" data-open="figure" data-idx="6"
+                  aria-label="Enlarge Fig. 3 from Small Initialization Matters for Large Language Models" aria-haspopup="dialog">
+              <span class="paper-image"><img loading="lazy" decoding="async" width="1561" height="737"
+                src="assets/fig-small.webp" alt="Residual flow and validation loss at different initialization scales."></span>
+              <span class="figure-label">Fig. 3 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></span>
+          </button>
+                </li>
+<li class="bib-entry" id="wang2026probability">
+                  <div class="bib-copy">
+                    <a class="bib-title" href="https://arxiv.org/abs/2610.11833">Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks</a>
+                    <span class="bib-authors">Yunji Wang<sup title="Equal contribution">*</sup>, <strong>Junjie Yao</strong><sup title="Equal contribution">*</sup>, Linyu Liu, Pinyan Lu, Zhi-Qin John Xu</span>
+                    <span class="bib-venue"><em>arXiv preprint</em> 2026</span>
+                    <span class="bib-actions"><span class="bib-links">[<a href="https://arxiv.org/abs/2610.11833" aria-label="arXiv — Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks">arXiv</a>]</span><span class="bib-links">[<button type="button" data-open="article" data-idx="7" aria-haspopup="dialog" aria-label="Summary for Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks">Summary</button>]</span><span class="bib-links">[<button type="button" data-open="bib" data-idx="7" aria-haspopup="dialog" aria-label="BibTeX for Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks">BibTeX</button>]</span></span>
+                  </div>
+                  <button type="button" class="paper-figure" data-open="figure" data-idx="7"
+                  aria-label="Enlarge Fig. 12 from Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks" aria-haspopup="dialog">
+              <span class="paper-image"><img loading="lazy" decoding="async" width="1561" height="642"
+                src="assets/fig-probability.webp" alt="Frequency concentration in individual neurons as the truncated and original GELU networks learn."></span>
+              <span class="figure-label">Fig. 12 <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+                <path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></span>
+          </button>
+                </li>
+              </ol></div>
+          </div>
+        </section>
+
+        <div class="ink-divider" aria-hidden="true"></div>
+        <section tabindex="-1" id="education" aria-labelledby="education-heading">
+          <div class="section-grid">
+            <div class="section-side">
+              <h2 class="section-heading" id="education-heading">Education</h2>
+            </div>
+            <div class="section-main"><div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-period">Sep 2023 – Present</span>
+                  <h3>PhD Student in Mathematics</h3>
+                  <p class="org">School of Mathematical Sciences, Shanghai Jiao Tong University</p>
+                  
+                  
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-period">Sep 2019 – Jun 2023</span>
+                  <h3>BS in Applied Mathematics</h3>
+                  <p class="org">School of Mathematical Sciences, Shanghai Jiao Tong University</p>
+                  
+                  
+                </div>
+              </div>
+            </div></div>
+          </div>
+        </section>
+
+        <div class="ink-divider" aria-hidden="true"></div>
+        <section tabindex="-1" id="experience" aria-labelledby="experience-heading">
+          <div class="section-grid">
+            <div class="section-side">
+              <h2 class="section-heading" id="experience-heading">Experience</h2>
+            </div>
+            <div class="section-main"><div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-period">Sep 2026 – Nov 2026</span>
+                  <h3>Algorithm Research Intern</h3>
+                  <p class="org"><a href="https://memtensor.com/">MemTensor</a></p>
+                  
+                  <p class="research">I helped develop <a href="https://memmy.memtensor.com/">Memmy</a> by improving its context management and tuning when it triggers compression. This substantially reduced operating costs.</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-period">Jul 2024 – Dec 2025</span>
+                  <h3>Large Language Model Research Intern</h3>
+                  <p class="org"><a href="https://iaar.ac.cn/">Institute for Advanced Algorithms Research, Shanghai</a></p>
+                  
+                  <p class="research">I studied how initialization scale and model architecture affect training stability and reasoning. My pretraining approach combined small initial weights with training refinements and improved scores by at least 4 percentage points on several tasks.</p><p class="research">I developed probability signatures and the Context Staircase framework to describe how token embeddings learn patterns in the data. I tested both across model architectures and data distributions.</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <span class="timeline-period">Jul 2022 – Jul 2023</span>
+                  <h3>Research Assistant Intern</h3>
+                  <p class="org"><a href="https://www.aisi.ac.cn/">AI for Science Institute, Beijing</a></p>
+                  
+                  <p class="research">I co-developed DeePODE, a solver for high-dimensional, stiff systems of ordinary differential equations. It combines evolutionary Monte Carlo sampling with an end-to-end neural network.</p><p class="research">I built datasets, trained and evaluated models across several scientific applications, and developed the accompanying Python package.</p>
+                </div>
+              </div>
+            </div></div>
+          </div>
+        </section>
+
+        <div class="ink-divider" aria-hidden="true"></div>
+        <section tabindex="-1" id="honors" aria-labelledby="honors-heading">
+          <div class="section-grid">
+            <div class="section-side">
+              <h2 class="section-heading" id="honors-heading">Honors</h2>
+            </div>
+            <div class="section-main"><div class="award-year">
+              <h3>2025</h3>
+              <ul><li>Young Talent Development Program for Doctoral Students <span>China Association for Science and Technology (CAST)</span></li><li>Weichai Power Scholarship</li></ul>
+            </div>
+<div class="award-year">
+              <h3>2023</h3>
+              <ul><li>Outstanding Bachelor’s Thesis (top 1%) <span>Shanghai Jiao Tong University</span></li><li>Outstanding Graduate <span>Shanghai Jiao Tong University</span></li></ul>
+            </div>
+<div class="award-year">
+              <h3>2022</h3>
+              <ul><li>Class A Scholarship (top 1%) <span>Shanghai Jiao Tong University</span></li><li>COSCO Shipping Scholarship</li></ul>
+            </div>
+<div class="award-year">
+              <h3>2021</h3>
+              <ul><li>Huawei Scholarship</li></ul>
+            </div></div>
+          </div>
+        </section>
+
+        <div class="ink-divider" aria-hidden="true"></div>
+        <section tabindex="-1" id="contact" aria-labelledby="contact-heading">
+          <div class="section-grid">
+            <div class="section-side">
+              <h2 class="section-heading" id="contact-heading">Contact</h2>
+            </div>
+            <div class="section-main"><p class="contact-line"><a href="mailto:yaojj22@sjtu.edu.cn">yaojj22@sjtu.edu.cn</a></p><p class="contact-line">School of Mathematical Sciences<br>Shanghai Jiao Tong University</p></div>
+          </div>
+        </section>
+
+        <footer class="scroll-footer">
+            <p id="copyright">© 2026 Junjie Yao</p>
+        </footer>
+    </main>
+
+    <dialog id="details" closedby="any" aria-labelledby="detail-title">
+        <form method="dialog"><button type="submit" aria-label="Close" class="close" autofocus>×</button></form>
+        <div id="detail-body"></div>
+    </dialog>
+    <template id="cv">
+      <div class="cv-top">
+        <h2>Junjie Yao</h2>
+        <div><a href="mailto:yaojj22@sjtu.edu.cn">yaojj22@sjtu.edu.cn</a></div>
+      </div>
+      <p class="affiliation">School of Mathematical Sciences, Shanghai Jiao Tong University</p>
+      <p class="cv-interests"><strong>Research interests</strong> · Applied mathematics and deep learning</p>
+      <div class="dialog-links">
+        <a href="assets/Junjie-Yao-CV.pdf" download="Junjie-Yao-CV.pdf">Download PDF</a>
+        <button data-open="print" type="button">Print CV</button>
+      </div>
+      <h3>Education</h3>
+      <div class="cv-item"><div><strong>PhD in Mathematics</strong>, Shanghai Jiao Tong University</div><span class="dates">Sep 2023 – Present</span></div><div class="cv-item"><div><strong>BS in Applied Mathematics</strong>, Shanghai Jiao Tong University</div><span class="dates">Sep 2019 – Jun 2023</span></div>
+      <h3>Research Internships</h3>
+      <div class="cv-item"><div><strong>Algorithm Research Intern</strong> · MemTensor</div><span class="dates">Sep 2026 – Nov 2026</span></div><p class="cv-desc">Improved Memmy’s context management and compression timing, substantially reducing operating costs.</p><div class="cv-item"><div><strong>Large Language Model Research Intern</strong> · Institute for Advanced Algorithms Research, Shanghai</div><span class="dates">Jul 2024 – Dec 2025</span></div><p class="cv-desc">Studied the effects of initialization and architecture on reasoning and training stability. Developed a pretraining method using small initial weights that improved scores by at least 4 percentage points on several tasks. Used probability signatures to track how token embeddings learn from context.</p><div class="cv-item"><div><strong>Research Assistant Intern</strong> · AI for Science Institute, Beijing</div><span class="dates">Jul 2022 – Jul 2023</span></div><p class="cv-desc">Co-developed DeePODE for stiff, multiscale systems of ordinary differential equations. Combined evolutionary Monte Carlo sampling with neural networks, built training datasets, evaluated models, and developed the accompanying Python package.</p>
+      <h3>Publications <span>* Equal contribution</span></h3>
+      <ol class="cv-papers"><li><strong>Junjie Yao</strong>, Zhangchen Zhou, Zhi-Qin John Xu. <a href="https://arxiv.org/abs/2609.37012">CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents</a>. <em>ICLR</em> 2027 <span class="distinction">· Accepted</span>.</li><li><strong>Junjie Yao</strong>, Zhongwang Zhang, Zhi-Qin John Xu. <a href="https://proceedings.mlr.press/v267/yao25g.html">An Analysis for Reasoning Bias of Language Models with Small Initialization</a>. <em>ICML</em> 2025 <span class="distinction">· Spotlight</span>.</li><li><strong>Junjie Yao</strong><sup title="Equal contribution">*</sup>, Yuxiao Yi<sup title="Equal contribution">*</sup>, Liangkai Hang, Weinan E, Weizong Wang, Yaoyu Zhang, Tianhan Zhang, Zhi-Qin John Xu. <a href="https://doi.org/10.1016/j.cpc.2025.109802">Solving multiscale dynamical systems by deep learning</a>. <em>Computer Physics Communications</em> 2025.</li><li>Zhongwang Zhang, Zhiwei Wang, <strong>Junjie Yao</strong>, Zhangchen Zhou, Xiaolong Li, Weinan E, Zhi-Qin John Xu. <a href="https://doi.org/10.4208/jml.250723">Anchor Function: A Type of Benchmark Functions for Studying Language Models</a>. <em>Journal of Machine Learning</em> 2026.</li><li>Tinghao Wang, Yuxiao Yi, <strong>Junjie Yao</strong>, Zhi-Qin John Xu, Tianhan Zhang, Zheng Chen. <a href="https://doi.org/10.1016/j.combustflame.2025.114105">Enforcing physical conservation in neural network surrogate models for complex chemical kinetics</a>. <em>Combustion and Flame</em> 2025.</li></ol>
+      <h3>Preprints</h3>
+      <ol class="cv-papers"><li><strong>Junjie Yao</strong>, Liangkai Hang, Zhi-Qin John Xu. <a href="https://arxiv.org/abs/2608.30315">Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization</a>. <em>arXiv</em> 2608.30315, 2026.</li><li>Liangkai Hang<sup title="Equal contribution">*</sup>, <strong>Junjie Yao</strong><sup title="Equal contribution">*</sup>, Zhiyu Li, Feiyu Xiong, Hongkang Yang, Zhi-Qin John Xu. <a href="https://arxiv.org/abs/2606.17945">Small Initialization Matters for Large Language Models</a>. <em>arXiv</em> 2606.17945, 2026.</li><li>Yunji Wang<sup title="Equal contribution">*</sup>, <strong>Junjie Yao</strong><sup title="Equal contribution">*</sup>, Linyu Liu, Pinyan Lu, Zhi-Qin John Xu. <a href="https://arxiv.org/abs/2610.11833">Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks</a>. <em>arXiv</em> 2610.11833, 2026.</li></ol>
+      <h3>Honors &amp; Scholarships</h3>
+      <div class="cv-year"><span class="dates">2025</span><div>CAST Young Talent Development Program for Doctoral Students · Weichai Power Scholarship</div></div><div class="cv-year"><span class="dates">2023</span><div>SJTU Outstanding Bachelor’s Thesis (top 1%) · SJTU Outstanding Graduate</div></div><div class="cv-year"><span class="dates">2022</span><div>SJTU Class A Scholarship (top 1%) · COSCO Shipping Scholarship</div></div><div class="cv-year"><span class="dates">2021</span><div>Huawei Scholarship</div></div>
+    </template>
+    <template id="figure-0">
+      <h2>CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents</h2>
+      <figure class="figure-view">
+        <div class="figure-scroll" tabindex="0" role="region" aria-label="Figure 1">
+          <button type="button" data-open="zoom" aria-label="Zoom in"></button>
+        </div>
+        <figcaption><strong>Fig. 1</strong> The cost of immediate edits and how CADOC replaces objects with retrievable cards.</figcaption>
+      </figure>
+      <div class="dialog-links">
+        <a href="https://ins.sjtu.edu.cn/people/xuzhiqin/pub/xuzhiqin/2026-CacheAwareDynamicObjectContext-arxiv.pdf#page=2" target="_blank" rel="noopener noreferrer">Source PDF · p. 2 ↗</a>
+        <button type="button" data-open="zoom">Zoom in</button>
+      </div>
+    </template>
+    <template id="article-0">
+      <h2>CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents</h2>
+      <p><strong>Junjie Yao</strong>, Zhangchen Zhou, Zhi-Qin John Xu</p>
+      <p class="stage"><em>ICLR</em> 2027 <span class="distinction">· Accepted</span></p>
+      <h3>Summary</h3>
+      <p>An agent can shorten its history by replacing large objects with small references, but each edit may invalidate the prompt cache. CADOC batches these edits and lets the agent retrieve the original objects on demand. In our evaluations, it cut input costs by about 40% on average while keeping task performance close to that of the full history.</p>
+      <div class="dialog-links"><a href="https://arxiv.org/abs/2609.37012" aria-label="arXiv — CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents">arXiv</a><button type="button" data-open="figure" data-idx="0" aria-haspopup="dialog" aria-label="Fig. 1 for CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents">Fig. 1</button><button type="button" data-open="bib" data-idx="0" aria-haspopup="dialog" aria-label="BibTeX for CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents">BibTeX</button></div>
+    </template>
+    <template id="bib-0">
+      <h2>BibTeX</h2>
+      <pre tabindex="0" id="citation"><code>@inproceedings{yao2027cadoc,
+  title = {{CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents}},
+  author = {Junjie Yao and Zhangchen Zhou and Zhi-Qin John Xu},
+  booktitle = {International Conference on Learning Representations},
+  year = {2027},
+  eprint = {2609.37012},
+  archivePrefix = {arXiv},
+  note = {Accepted},
+  url = {https://arxiv.org/abs/2609.37012}
+}</code></pre>
+      <div class="dialog-links">
+        <button type="button" data-open="copy">Copy citation</button>
+        <button type="button" data-open="article" data-idx="0" aria-haspopup="dialog" aria-label="Read summary for CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents">Read summary</button>
+      </div>
+      <div role="status" class="stage" id="copy-status"></div>
+    </template>
+    <template id="figure-1">
+      <h2>An Analysis for Reasoning Bias of Language Models with Small Initialization</h2>
+      <figure class="figure-view">
+        <div class="figure-scroll" tabindex="0" role="region" aria-label="Figure 4">
+          <button type="button" data-open="zoom" aria-label="Zoom in"></button>
+        </div>
+        <figcaption><strong>Fig. 4</strong> Embedding similarities for memory and reasoning anchors at epochs 50 and 900.</figcaption>
+      </figure>
+      <div class="dialog-links">
+        <a href="https://ins.sjtu.edu.cn/people/xuzhiqin/pub/xuzhiqin/2025-initialcomplexity-ICML.pdf#page=5" target="_blank" rel="noopener noreferrer">Source PDF · p. 5 ↗</a>
+        <button type="button" data-open="zoom">Zoom in</button>
+      </div>
+    </template>
+    <template id="article-1">
+      <h2>An Analysis for Reasoning Bias of Language Models with Small Initialization</h2>
+      <p><strong>Junjie Yao</strong>, Zhongwang Zhang, Zhi-Qin John Xu</p>
+      <p class="stage"><em>ICML</em> 2025 <span class="distinction">· Spotlight</span></p>
+      <h3>Summary</h3>
+      <p>When a language model can either learn a rule or memorize its training examples, what tips the balance? We find that smaller initial weights favor reasoning. Experiments with controlled sequences and natural language trace this effect to the early development of token embeddings and self-attention.</p>
+      <div class="dialog-links"><a href="https://proceedings.mlr.press/v267/yao25g.html" aria-label="Paper — An Analysis for Reasoning Bias of Language Models with Small Initialization">Paper</a><button type="button" data-open="figure" data-idx="1" aria-haspopup="dialog" aria-label="Fig. 4 for An Analysis for Reasoning Bias of Language Models with Small Initialization">Fig. 4</button><button type="button" data-open="bib" data-idx="1" aria-haspopup="dialog" aria-label="BibTeX for An Analysis for Reasoning Bias of Language Models with Small Initialization">BibTeX</button></div>
+    </template>
+    <template id="bib-1">
+      <h2>BibTeX</h2>
+      <pre tabindex="0" id="citation"><code>@inproceedings{pmlr-v267-yao25g,
+  title = {{An Analysis for Reasoning Bias of Language Models with Small Initialization}},
+  author = {Junjie Yao and Zhongwang Zhang and Zhi-Qin John Xu},
+  booktitle = {Proceedings of the 42nd International Conference on Machine Learning},
+  year = {2025},
+  series = {Proceedings of Machine Learning Research},
+  volume = {267},
+  pages = {71834--71864},
+  publisher = {PMLR},
+  url = {https://proceedings.mlr.press/v267/yao25g.html}
+}</code></pre>
+      <div class="dialog-links">
+        <button type="button" data-open="copy">Copy citation</button>
+        <button type="button" data-open="article" data-idx="1" aria-haspopup="dialog" aria-label="Read summary for An Analysis for Reasoning Bias of Language Models with Small Initialization">Read summary</button>
+      </div>
+      <div role="status" class="stage" id="copy-status"></div>
+    </template>
+    <template id="figure-2">
+      <h2>Solving multiscale dynamical systems by deep learning</h2>
+      <figure class="figure-view">
+        <div class="figure-scroll" tabindex="0" role="region" aria-label="Figure 3">
+          <button type="button" data-open="zoom" aria-label="Zoom in"></button>
+        </div>
+        <figcaption><strong>Fig. 3</strong> DeePODE and CVODE simulations of spherical and turbulent reaction fronts over time.</figcaption>
+      </figure>
+      <div class="dialog-links">
+        <a href="https://ins.sjtu.edu.cn/people/xuzhiqin/pub/xuzhiqin/2025-deepode-CPC.pdf#page=6" target="_blank" rel="noopener noreferrer">Source PDF · p. 6 ↗</a>
+        <button type="button" data-open="zoom">Zoom in</button>
+      </div>
+    </template>
+    <template id="article-2">
+      <h2>Solving multiscale dynamical systems by deep learning</h2>
+      <p><strong>Junjie Yao</strong><sup title="Equal contribution">*</sup>, Yuxiao Yi<sup title="Equal contribution">*</sup>, Liangkai Hang, Weinan E, Weizong Wang, Yaoyu Zhang, Tianhan Zhang, Zhi-Qin John Xu <span class="equal">(* Equal contribution)</span></p>
+      <p class="stage"><em>Computer Physics Communications</em> 2025</p>
+      <h3>Summary</h3>
+      <p>Fast and slow processes in the same system can force numerical solvers to take very small time steps. DeePODE samples states along the system’s trajectories and trains a neural network to predict changes over larger steps. We tested the method on systems ranging from population dynamics to electrical circuits and reacting flows.</p>
+      <div class="dialog-links"><a href="https://doi.org/10.1016/j.cpc.2025.109802" aria-label="Paper — Solving multiscale dynamical systems by deep learning">Paper</a><a href="https://arxiv.org/abs/2401.01220">arXiv</a><button type="button" data-open="figure" data-idx="2" aria-haspopup="dialog" aria-label="Fig. 3 for Solving multiscale dynamical systems by deep learning">Fig. 3</button><button type="button" data-open="bib" data-idx="2" aria-haspopup="dialog" aria-label="BibTeX for Solving multiscale dynamical systems by deep learning">BibTeX</button></div>
+    </template>
+    <template id="bib-2">
+      <h2>BibTeX</h2>
+      <pre tabindex="0" id="citation"><code>@article{yao2025multiscale,
+  title = {{Solving multiscale dynamical systems by deep learning}},
+  author = {Junjie Yao and Yuxiao Yi and Liangkai Hang and Weinan E and Weizong Wang and Yaoyu Zhang and Tianhan Zhang and Zhi-Qin John Xu},
+  journal = {Computer Physics Communications},
+  year = {2025},
+  volume = {316},
+  pages = {109802},
+  doi = {10.1016/j.cpc.2025.109802},
+  eprint = {2401.01220},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.1016/j.cpc.2025.109802}
+}</code></pre>
+      <div class="dialog-links">
+        <button type="button" data-open="copy">Copy citation</button>
+        <button type="button" data-open="article" data-idx="2" aria-haspopup="dialog" aria-label="Read summary for Solving multiscale dynamical systems by deep learning">Read summary</button>
+      </div>
+      <div role="status" class="stage" id="copy-status"></div>
+    </template>
+    <template id="figure-3">
+      <h2>Anchor Function: A Type of Benchmark Functions for Studying Language Models</h2>
+      <figure class="figure-view">
+        <div class="figure-scroll" tabindex="0" role="region" aria-label="Figure 5.4">
+          <button type="button" data-open="zoom" aria-label="Zoom in"></button>
+        </div>
+        <figcaption><strong>Fig. 5.4</strong> How a two-layer transformer retrieves a token in the identity task.</figcaption>
+      </figure>
+      <div class="dialog-links">
+        <a href="https://ins.sjtu.edu.cn/people/xuzhiqin/pub/xuzhiqin/2026-anchorfunctionJML.pdf#page=23" target="_blank" rel="noopener noreferrer">Source PDF · p. 23 ↗</a>
+        <button type="button" data-open="zoom">Zoom in</button>
+      </div>
+    </template>
+    <template id="article-3">
+      <h2>Anchor Function: A Type of Benchmark Functions for Studying Language Models</h2>
+      <p>Zhongwang Zhang, Zhiwei Wang, <strong>Junjie Yao</strong>, Zhangchen Zhou, Xiaolong Li, Weinan E, Zhi-Qin John Xu</p>
+      <p class="stage"><em>Journal of Machine Learning</em> 2026</p>
+      <h3>Summary</h3>
+      <p>Anchor functions generate sequences in which an anchor token specifies an operation on a key token. Because the underlying rule is known, we can vary the training distribution and test which rules a language model generalizes to unseen examples.</p>
+      <div class="dialog-links"><a href="https://doi.org/10.4208/jml.250723" aria-label="Paper — Anchor Function: A Type of Benchmark Functions for Studying Language Models">Paper</a><a href="https://arxiv.org/abs/2401.08309">arXiv</a><button type="button" data-open="figure" data-idx="3" aria-haspopup="dialog" aria-label="Fig. 5.4 for Anchor Function: A Type of Benchmark Functions for Studying Language Models">Fig. 5.4</button><button type="button" data-open="bib" data-idx="3" aria-haspopup="dialog" aria-label="BibTeX for Anchor Function: A Type of Benchmark Functions for Studying Language Models">BibTeX</button></div>
+    </template>
+    <template id="bib-3">
+      <h2>BibTeX</h2>
+      <pre tabindex="0" id="citation"><code>@article{zhang2026anchor,
+  title = {{Anchor Function: A Type of Benchmark Functions for Studying Language Models}},
+  author = {Zhongwang Zhang and Zhiwei Wang and Junjie Yao and Zhangchen Zhou and Xiaolong Li and Weinan E and Zhi-Qin John Xu},
+  journal = {Journal of Machine Learning},
+  year = {2026},
+  volume = {5},
+  number = {2},
+  pages = {97--134},
+  doi = {10.4208/jml.250723},
+  eprint = {2401.08309},
+  archivePrefix = {arXiv},
+  url = {https://doi.org/10.4208/jml.250723}
+}</code></pre>
+      <div class="dialog-links">
+        <button type="button" data-open="copy">Copy citation</button>
+        <button type="button" data-open="article" data-idx="3" aria-haspopup="dialog" aria-label="Read summary for Anchor Function: A Type of Benchmark Functions for Studying Language Models">Read summary</button>
+      </div>
+      <div role="status" class="stage" id="copy-status"></div>
+    </template>
+    <template id="figure-4">
+      <h2>Enforcing physical conservation in neural network surrogate models for complex chemical kinetics</h2>
+      <figure class="figure-view">
+        <div class="figure-scroll" tabindex="0" role="region" aria-label="Figure 1">
+          <button type="button" data-open="zoom" aria-label="Zoom in"></button>
+        </div>
+        <figcaption><strong>Fig. 1</strong> A neural network for chemical kinetics and three ways to handle conservation constraints.</figcaption>
+      </figure>
+      <div class="dialog-links">
+        <a href="https://ins.sjtu.edu.cn/people/xuzhiqin/pub/xuzhiqin/2025-physicschemode-CNF.pdf#page=3" target="_blank" rel="noopener noreferrer">Source PDF · p. 3 ↗</a>
+        <button type="button" data-open="zoom">Zoom in</button>
+      </div>
+    </template>
+    <template id="article-4">
+      <h2>Enforcing physical conservation in neural network surrogate models for complex chemical kinetics</h2>
+      <p>Tinghao Wang, Yuxiao Yi, <strong>Junjie Yao</strong>, Zhi-Qin John Xu, Tianhan Zhang, Zheng Chen</p>
+      <p class="stage"><em>Combustion and Flame</em> 2025</p>
+      <h3>Summary</h3>
+      <p>A neural surrogate can predict chemical reaction rates accurately yet violate conservation laws. We build conservation of mass, energy and chemical elements into the model and compare its predictions with unconstrained networks and networks trained with penalty terms.</p>
+      <div class="dialog-links"><a href="https://doi.org/10.1016/j.combustflame.2025.114105" aria-label="Paper — Enforcing physical conservation in neural network surrogate models for complex chemical kinetics">Paper</a><button type="button" data-open="figure" data-idx="4" aria-haspopup="dialog" aria-label="Fig. 1 for Enforcing physical conservation in neural network surrogate models for complex chemical kinetics">Fig. 1</button><button type="button" data-open="bib" data-idx="4" aria-haspopup="dialog" aria-label="BibTeX for Enforcing physical conservation in neural network surrogate models for complex chemical kinetics">BibTeX</button></div>
+    </template>
+    <template id="bib-4">
+      <h2>BibTeX</h2>
+      <pre tabindex="0" id="citation"><code>@article{wang2025conservation,
+  title = {{Enforcing physical conservation in neural network surrogate models for complex chemical kinetics}},
+  author = {Tinghao Wang and Yuxiao Yi and Junjie Yao and Zhi-Qin John Xu and Tianhan Zhang and Zheng Chen},
+  journal = {Combustion and Flame},
+  year = {2025},
+  volume = {275},
+  pages = {114105},
+  doi = {10.1016/j.combustflame.2025.114105},
+  url = {https://doi.org/10.1016/j.combustflame.2025.114105}
+}</code></pre>
+      <div class="dialog-links">
+        <button type="button" data-open="copy">Copy citation</button>
+        <button type="button" data-open="article" data-idx="4" aria-haspopup="dialog" aria-label="Read summary for Enforcing physical conservation in neural network surrogate models for complex chemical kinetics">Read summary</button>
+      </div>
+      <div role="status" class="stage" id="copy-status"></div>
+    </template>
+    <template id="figure-5">
+      <h2>Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization</h2>
+      <figure class="figure-view">
+        <div class="figure-scroll" tabindex="0" role="region" aria-label="Figure 1">
+          <button type="button" data-open="zoom" aria-label="Zoom in"></button>
+        </div>
+        <figcaption><strong>Fig. 1</strong> Token embeddings align with progressively higher-order patterns during training on addition.</figcaption>
+      </figure>
+      <div class="dialog-links">
+        <a href="https://ins.sjtu.edu.cn/people/xuzhiqin/pub/xuzhiqin/2026-ContextStaircase-arxiv.pdf#page=3" target="_blank" rel="noopener noreferrer">Source PDF · p. 3 ↗</a>
+        <button type="button" data-open="zoom">Zoom in</button>
+      </div>
+    </template>
+    <template id="article-5">
+      <h2>Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization</h2>
+      <p><strong>Junjie Yao</strong>, Liangkai Hang, Zhi-Qin John Xu</p>
+      <p class="stage"><em>arXiv preprint</em> 2026</p>
+      <h3>Summary</h3>
+      <p>Which patterns do token embeddings learn first? Under small initialization, they initially reflect associations between individual tokens and labels. They then capture patterns involving progressively more context. We analyze this progression in feed-forward and self-attention networks.</p>
+      <div class="dialog-links"><a href="https://arxiv.org/abs/2608.30315" aria-label="arXiv — Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization">arXiv</a><button type="button" data-open="figure" data-idx="5" aria-haspopup="dialog" aria-label="Fig. 1 for Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization">Fig. 1</button><button type="button" data-open="bib" data-idx="5" aria-haspopup="dialog" aria-label="BibTeX for Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization">BibTeX</button></div>
+    </template>
+    <template id="bib-5">
+      <h2>BibTeX</h2>
+      <pre tabindex="0" id="citation"><code>@misc{yao2026staircase,
+  title = {{Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization}},
+  author = {Junjie Yao and Liangkai Hang and Zhi-Qin John Xu},
+  year = {2026},
+  eprint = {2608.30315},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2608.30315}
+}</code></pre>
+      <div class="dialog-links">
+        <button type="button" data-open="copy">Copy citation</button>
+        <button type="button" data-open="article" data-idx="5" aria-haspopup="dialog" aria-label="Read summary for Context Staircase: Signature-Aligned Dynamics of Token Embeddings under Small Initialization">Read summary</button>
+      </div>
+      <div role="status" class="stage" id="copy-status"></div>
+    </template>
+    <template id="figure-6">
+      <h2>Small Initialization Matters for Large Language Models</h2>
+      <figure class="figure-view">
+        <div class="figure-scroll" tabindex="0" role="region" aria-label="Figure 3">
+          <button type="button" data-open="zoom" aria-label="Zoom in"></button>
+        </div>
+        <figcaption><strong>Fig. 3</strong> Residual flow and validation loss at different initialization scales.</figcaption>
+      </figure>
+      <div class="dialog-links">
+        <a href="https://ins.sjtu.edu.cn/people/xuzhiqin/pub/xuzhiqin/2026-SmallInitialization-arxiv.pdf#page=7" target="_blank" rel="noopener noreferrer">Source PDF · p. 7 ↗</a>
+        <button type="button" data-open="zoom">Zoom in</button>
+      </div>
+    </template>
+    <template id="article-6">
+      <h2>Small Initialization Matters for Large Language Models</h2>
+      <p>Liangkai Hang<sup title="Equal contribution">*</sup>, <strong>Junjie Yao</strong><sup title="Equal contribution">*</sup>, Zhiyu Li, Feiyu Xiong, Hongkang Yang, Zhi-Qin John Xu <span class="equal">(* Equal contribution)</span></p>
+      <p class="stage"><em>arXiv preprint</em> 2026</p>
+      <h3>Summary</h3>
+      <p>We vary the starting scale of model weights during pretraining. Smaller weights help most on reasoning tasks and on predictions that depend strongly on context. We track how the model’s internal representations change as it learns.</p>
+      <div class="dialog-links"><a href="https://arxiv.org/abs/2606.17945" aria-label="arXiv — Small Initialization Matters for Large Language Models">arXiv</a><button type="button" data-open="figure" data-idx="6" aria-haspopup="dialog" aria-label="Fig. 3 for Small Initialization Matters for Large Language Models">Fig. 3</button><button type="button" data-open="bib" data-idx="6" aria-haspopup="dialog" aria-label="BibTeX for Small Initialization Matters for Large Language Models">BibTeX</button></div>
+    </template>
+    <template id="bib-6">
+      <h2>BibTeX</h2>
+      <pre tabindex="0" id="citation"><code>@misc{hang2026small,
+  title = {{Small Initialization Matters for Large Language Models}},
+  author = {Liangkai Hang and Junjie Yao and Zhiyu Li and Feiyu Xiong and Hongkang Yang and Zhi-Qin John Xu},
+  year = {2026},
+  eprint = {2606.17945},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2606.17945}
+}</code></pre>
+      <div class="dialog-links">
+        <button type="button" data-open="copy">Copy citation</button>
+        <button type="button" data-open="article" data-idx="6" aria-haspopup="dialog" aria-label="Read summary for Small Initialization Matters for Large Language Models">Read summary</button>
+      </div>
+      <div role="status" class="stage" id="copy-status"></div>
+    </template>
+    <template id="figure-7">
+      <h2>Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks</h2>
+      <figure class="figure-view">
+        <div class="figure-scroll" tabindex="0" role="region" aria-label="Figure 12">
+          <button type="button" data-open="zoom" aria-label="Zoom in"></button>
+        </div>
+        <figcaption><strong>Fig. 12</strong> Frequency concentration in individual neurons as the truncated and original GELU networks learn.</figcaption>
+      </figure>
+      <div class="dialog-links">
+        <a href="https://ins.sjtu.edu.cn/people/xuzhiqin/pub/xuzhiqin/2026-ProbabilitySignatureDynamics-arxiv.pdf#page=19" target="_blank" rel="noopener noreferrer">Source PDF · p. 19 ↗</a>
+        <button type="button" data-open="zoom">Zoom in</button>
+      </div>
+    </template>
+    <template id="article-7">
+      <h2>Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks</h2>
+      <p>Yunji Wang<sup title="Equal contribution">*</sup>, <strong>Junjie Yao</strong><sup title="Equal contribution">*</sup>, Linyu Liu, Pinyan Lu, Zhi-Qin John Xu <span class="equal">(* Equal contribution)</span></p>
+      <p class="stage"><em>arXiv preprint</em> 2026</p>
+      <h3>Summary</h3>
+      <p>Networks trained on modular addition often develop representations with a Fourier structure. We connect the emergence of these patterns to conditional statistics of the training data, which we call probability signatures, and examine how label noise changes early learning.</p>
+      <div class="dialog-links"><a href="https://arxiv.org/abs/2610.11833" aria-label="arXiv — Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks">arXiv</a><button type="button" data-open="figure" data-idx="7" aria-haspopup="dialog" aria-label="Fig. 12 for Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks">Fig. 12</button><button type="button" data-open="bib" data-idx="7" aria-haspopup="dialog" aria-label="BibTeX for Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks">BibTeX</button></div>
+    </template>
+    <template id="bib-7">
+      <h2>BibTeX</h2>
+      <pre tabindex="0" id="citation"><code>@misc{wang2026probability,
+  title = {{Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks}},
+  author = {Yunji Wang and Junjie Yao and Linyu Liu and Pinyan Lu and Zhi-Qin John Xu},
+  year = {2026},
+  eprint = {2610.11833},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2610.11833}
+}</code></pre>
+      <div class="dialog-links">
+        <button type="button" data-open="copy">Copy citation</button>
+        <button type="button" data-open="article" data-idx="7" aria-haspopup="dialog" aria-label="Read summary for Probability-Signature Dynamics: Unpacking Modular Addition Learning Within Two-Layer Networks">Read summary</button>
+      </div>
+      <div role="status" class="stage" id="copy-status"></div>
+    </template>
+    <script src="script.js"></script>
+</body>
+</html>
